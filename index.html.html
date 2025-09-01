@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Form - TOK</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("https://st2.depositphotos.com/3591429/8627/i/450/depositphotos_86272800-stock-photo-group-of-business-people-corporate.jpg") no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+    }
+
+    /* Blur + light overlay */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(6px);
+      z-index: -1;
+    }
+
+    .Head {
+      background: rgba(13, 71, 161, 0.9);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 4px solid #1565c0;
+    }
+
+    .Head img {
+      width: 120px;
+      margin-bottom: 10px;
+    }
+
+    .Head h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1.5px;
+      line-height: 1.4;
+    }
+
+    .Morque {
+      background: rgba(21, 101, 192, 0.9);
+      color: white;
+      padding: 8px;
+      font-weight: bold;
+    }
+
+    .academy-info {
+      max-width: 700px;
+      margin: 20px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 15px 20px;
+      border-left: 6px solid #0d47a1;
+      border-radius: 8px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .academy-info h2 {
+      margin: 0;
+      font-size: 20px;
+      color: #0d47a1;
+    }
+
+    .academy-info p {
+      margin: 5px 0;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .Formfill {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .Formfill h3 {
+      font-size: 26px;
+      color: #0d47a1;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #0d47a1;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .Form {
+      max-width: 600px;
+      margin: 30px auto;
+      background: rgba(255,255,255,0.95);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .Form label {
+      display: block;
+      margin: 10px 0 6px;
+      font-weight: bold;
+    }
+
+    .Form input[type="text"],
+    .Form input[type="date"],
+    .Form input[type="email"],
+    .Form select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .Form input:focus,
+    .Form select:focus {
+      border-color: #0d47a1;
+      box-shadow: 0 0 6px rgba(13, 71, 161, 0.5);
+    }
+
+    .Form .gender-options {
+      margin: 10px 0;
+    }
+
+    .Form .gender-options label {
+      margin-right: 15px;
+      font-weight: normal;
+    }
+
+    .Form input[type="submit"],
+    .Form input[type="reset"] {
+      background: #0d47a1;
+      color: white;
+      padding: 10px 20px;
+      margin: 15px 5px 0;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 15px;
+    }
+
+    .Form input[type="submit"]:hover,
+    .Form input[type="reset"]:hover {
+      background: #1565c0;
+    }
+
+    .footer {
+      text-align: center;
+      background: rgba(13, 71, 161, 0.9);
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    .footer p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="Head">
+    <img src="logo.jpeg" alt="Academy Logo">
+    <h1>THE OCEAN OF KNOWLEDGE<br>COACHING AND COMPUTER ACADEMY</h1>
+  </div>
+
+  <div class="Morque">
+    <marquee>Welcome To The Ocean of Knowledge Coaching and Computer Academy Gogdara Swat</marquee>
+  </div>
+
+  <div class="academy-info">
+    <h2>About Academy</h2>
+    <p><b>Established:</b> Since 2015</p>
+    <p><b>Programs Offered:</b> Coaching Classes (6th to BS), Computer Courses, Professional Trainings</p>
+    <p><b>Mission:</b> To provide quality education and computer literacy to every student.</p>
+  </div>
+
+  <div class="Formfill">
+    <h3>Admission Form</h3>
+  </div>
+
+  <div class="Form">
+    <form id="admissionForm">
+      <label>Admission Date</label>
+      <input type="date" name="admissionDate" required>
+
+      <label>Name</label>
+      <input type="text" name="name" required>
+
+      <label>Father Name</label>
+      <input type="text" name="fatherName" required>
+
+      <label>CNIC / B-Form</label>
+      <input type="text" name="cnic" placeholder="e.g. 12345-6789012-3" required>
+
+      <label>Date Of Birth</label>
+      <input type="date" name="dob" required>
+
+      <label>Gender</label>
+      <div class="gender-options">
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+
+      <label>Contact No</label>
+      <input type="text" name="contact" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Address</label>
+      <input type="text" name="address" required>
+
+      <label>Previous School / College</label>
+      <input type="text" name="previousSchool">
+
+      <label>Class</label>
+      <select name="className">
+        <option>6th</option>
+        <option>7th</option>
+        <option>8th</option>
+        <option>9th</option>
+        <option>10th</option>
+        <option>11th</option>
+        <option>12th</option>
+        <option>B.S</option>
+      </select>
+
+      <label>Course</label>
+      <select name="course">
+        <option>MS OFFICE</option>
+        <option>Graphic Design</option>
+        <option>Web Development</option>
+        <option>Typing Course</option>
+        <option>English Language</option>
+      </select>
+
+      <br>
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </form>
+  </div>
+
+  <div class="footer">
+    <p><b>Contact Us:</b> 0300-1234567 | oceanknowledge@gmail.com</p>
+    <p>Location: Gogdara, Swat</p>
+    <p>&copy; 2015 - 2025 The Ocean of Knowledge Coaching and Computer Academy</p>
+  </div>
+
+  <!-- Script for Google Sheets Connection -->
+  <script>
+  document.getElementById("admissionForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    var formData = {
+      admissionDate: document.querySelector('input[name="admissionDate"]').value,
+      name: document.querySelector('input[name="name"]').value,
+      fatherName: document.querySelector('input[name="fatherName"]').value,
+      cnic: document.querySelector('input[name="cnic"]').value,
+      dob: document.querySelector('input[name="dob"]').value,
+      gender: document.querySelector('input[name="gender"]:checked') ? document.querySelector('input[name="gender"]:checked').value : "",
+      contact: document.querySelector('input[name="contact"]').value,
+      email: document.querySelector('input[name="email"]').value,
+      address: document.querySelector('input[name="address"]').value,
+      previousSchool: document.querySelector('input[name="previousSchool"]').value,
+      className: document.querySelector('select[name="className"]').value,
+      course: document.querySelector('select[name="course"]').value
+    };
+
+    fetch("https://script.google.com/macros/s/AKfycbxG82C25PD_iObn4GUuA3enCijyeozYcqHC-pogtZm1GdAquiCy-QRQbf2ajhmw56ae/exec", {  
+      method: "POST",
+      body: JSON.stringify(formData),
+      headers: { "Content-Type": "application/json" }
+    })
+    .then(res => res.json())   // ✅ درست
+    .then(data => {
+      alert("✅ Form Submitted Successfully!");
+      document.getElementById("admissionForm").reset();
+    })
+    .catch(err => alert("❌ Error: " + err));
+  });
+</script>
+
+
+</body>
+</html>
